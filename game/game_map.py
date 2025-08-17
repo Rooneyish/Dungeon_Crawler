@@ -84,8 +84,8 @@ if __name__ == "__main__":
     game_map.set_player_position(2, 2)
     game_map.display_map()
 
-    game_map.move_player("north")
+    game_map.move_player("up")
     game_map.display_map()
 
-    game_map.move_player("east")
+    game_map.move_player("right")
     game_map.display_map()
